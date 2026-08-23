@@ -1,0 +1,84 @@
+body {
+  background-color: #000000;
+  font-family: 'Courier New', monospace;
+  color: #4dcc7a;
+}
+
+#principal {
+  width: 500px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #0a0a0a;
+  border: 2px solid #4dcc7a;
+}
+
+h1 {
+  color: #4dcc7a;
+  text-transform: uppercase;
+  border-bottom: 1px dashed #4dcc7a;
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+.campo {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #4dcc7a;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 8px;
+  background-color: #0d0d0d;
+  border: 1px solid #4dcc7a;
+  color: #4dcc7a;
+  font-family: 'Courier New', monospace;
+  box-sizing: border-box;
+}
+
+textarea {
+  width: 100%;
+  padding: 8px;
+  background-color: #0d0d0d;
+  border: 1px solid #4dcc7a;
+  color: #4dcc7a;
+  font-family: 'Courier New', monospace;
+  box-sizing: border-box;
+  resize: vertical;
+}
+
+input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+.campo label[for="tecnologia"],
+.campo label[for="arte"],
+.campo label[for="deporte"] {
+  display: inline;
+  font-weight: normal;
+  margin-right: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4dcc7a;
+  color: #000000;
+  border: none;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #ffffff;
+}
